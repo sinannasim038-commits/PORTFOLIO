@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f1e9">
+  <meta name="description" content="Dream CV (2026-2035 Career Blueprint) of Nasim Sha — Civil Engineering with AI & Machine Learning, targeting Senior Software Engineer (AI for AEC) at Autodesk.">
+  <title>2035 Dream CV | Nasim Sha &mdash; Civil Engineering &times; AI &amp; ML</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23e85d3f'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='700' font-size='28' fill='%23ffffff'%3ENS%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f3f1e9;
+      --paper-card: #faf9f5;
+      --ink: #17241d;
+      --muted: #556159;
+      --green: #24543b;
+      --lime: #d7ed79;
+      --orange: #e85d3f;
+      --line: rgba(23, 36, 29, .17);
+      --mono: "DM Mono", monospace;
+      --sans: "Manrope", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 86px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+    ::selection { background: var(--lime); color: var(--ink); }
+    a { color: inherit; }
+    button { font: inherit; }
+    .shell { width: min(1080px, calc(100% - 64px)); margin-inline: auto; }
+    .mono { font-family: var(--mono); font-size: 11px; letter-spacing: 0.2px; text-transform: uppercase; }
+
+    /* Shared Navigation */
+    .site-header { position: sticky; z-index: 30; top: 0; background: rgba(243, 241, 233, .95); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+    .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; font-size: 15px; }
+    .brand-mark { display: grid; width: 31px; aspect-ratio: 1; place-items: center; background: var(--orange); color: white; font-family: var(--mono); font-size: 12px; }
+    .nav-links { display: flex; align-items: center; gap: 26px; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: 12px; font-weight: 700; transition: color .2s ease; }
+    .nav-links a:hover, .nav-links a:focus-visible, .nav-links a[aria-current="page"] { color: var(--orange); }
+    .nav-links .nav-cta { padding: 11px 16px; border: 1px solid var(--ink); color: var(--ink); transition: background .2s ease, color .2s ease; }
+    .nav-links .nav-cta:hover { background: var(--ink); color: var(--paper); }
+    .menu-toggle { display: none; width: 42px; height: 42px; border: 1px solid var(--line); background: transparent; color: var(--ink); cursor: pointer; }
+
+    .button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 0 16px; border: 1px solid var(--ink); text-decoration: none; font-size: 12px; font-weight: 800; cursor: pointer; transition: transform .2s ease, background .2s ease, color .2s ease; }
+    .button:hover { transform: translateY(-2px); }
+    .button-primary { background: var(--green); border-color: var(--green); color: #ffffff; }
+    .button-lime { background: var(--lime); border-color: var(--lime); color: var(--ink); }
+    .button-lime:hover { background: #ffffff; border-color: #ffffff; color: var(--ink); }
+    .button-secondary { background: transparent; color: var(--ink); }
+    .button-secondary:hover { background: var(--ink); color: var(--paper); }
+
+    /* Top Career Vision Framing Banner */
+    .vision-banner {
+      margin-top: 32px;
+      background: var(--ink);
+      color: var(--paper);
+      border: 1px solid var(--ink);
+      padding: 26px 30px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .vision-banner-copy { max-width: 660px; }
+    .vision-kicker { display: inline-flex; align-items: center; gap: 8px; color: var(--lime); font-weight: 700; margin-bottom: 8px; }
+    .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--orange); display: inline-block; }
+    .vision-banner h1 { margin: 0 0 8px; font-size: clamp(24px, 3.2vw, 34px); font-weight: 800; line-height: 1.15; }
+    .vision-banner p { margin: 0; font-size: 14px; line-height: 1.65; color: rgba(243, 241, 233, .82); }
+    .vision-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    /* Main Editorial CV Dossier Sheet */
+    .cv-sheet {
+      margin-block: 28px 68px;
+      background: #ffffff;
+      border: 1px solid var(--line);
+      box-shadow: 0 20px 50px rgba(23, 36, 29, .06);
+      padding: 46px 48px;
+    }
+
+    /* CV Header */
+    .cv-header {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 28px;
+      align-items: center;
+      padding-bottom: 28px;
+      border-bottom: 2px solid var(--ink);
+      margin-bottom: 32px;
+    }
+    .cv-portrait {
+      width: 120px;
+      height: 148px;
+      border: 1px solid var(--line);
+      overflow: hidden;
+      background: var(--green);
+    }
+    .cv-portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center 16%; display: block; }
+    .cv-name-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+    .cv-header h2 { margin: 0; font-size: clamp(30px, 4vw, 42px); font-weight: 800; letter-spacing: -0.5px; line-height: 1.05; }
+    .cv-target-pill { padding: 5px 11px; background: var(--lime); color: var(--ink); font-weight: 700; font-size: 10px; }
+    .cv-role-title { font-size: 16px; font-weight: 700; color: var(--green); margin: 0 0 14px; }
+    .cv-contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .cv-contact-grid span, .cv-contact-grid a { text-decoration: none; font-weight: 600; }
+    .cv-contact-grid a:hover { color: var(--orange); text-decoration: underline; }
+    .cv-contact-grid strong { color: var(--ink); }
+
+    /* CV Sections */
+    .cv-section { padding-bottom: 28px; margin-bottom: 28px; border-bottom: 1px solid var(--line); }
+    .cv-section:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
+    .cv-section-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin: 0 0 18px;
+      font-size: 13px;
+      font-family: var(--mono);
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--green);
+      letter-spacing: 0.6px;
+    }
+    .cv-section-tag { font-size: 10px; color: var(--orange); }
+
+    .cv-objective { margin: 0; font-size: 15px; line-height: 1.8; color: var(--ink); background: var(--paper-card); border-left: 4px solid var(--green); padding: 18px 22px; }
+
+    /* Education Table */
+    .edu-table-wrap { overflow-x: auto; }
+    .edu-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .edu-table th, .edu-table td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line); }
+    .edu-table th { background: var(--paper-card); font-family: var(--mono); font-size: 10px; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+    .edu-table td strong { color: var(--ink); }
+    .status-chip { display: inline-block; padding: 2px 7px; font-family: var(--mono); font-size: 10px; font-weight: 700; margin-left: 6px; }
+    .chip-real { background: var(--paper); border: 1px solid var(--line); color: var(--green); }
+    .chip-target { background: rgba(232, 93, 63, .12); border: 1px solid rgba(232, 93, 63, .3); color: var(--orange); }
+
+    /* Experience Timeline Rows */
+    .exp-list { display: flex; flex-direction: column; gap: 20px; }
+    .exp-item {
+      padding: 20px 22px;
+      background: var(--paper-card);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--line);
+    }
+    .exp-item.is-senior { border-left-color: var(--orange); background: #faf7f0; }
+    .exp-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; margin-bottom: 10px; }
+    .exp-head h3 { margin: 0; font-size: 16px; font-weight: 800; color: var(--ink); }
+    .exp-date { color: var(--orange); font-weight: 700; font-size: 11px; }
+    .exp-sub { font-size: 12px; font-weight: 700; color: var(--green); margin: -6px 0 10px; }
+    .exp-bullets { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; line-height: 1.65; color: var(--muted); }
+    .exp-bullets strong { color: var(--ink); }
+
+    /* Academic Projects Grid */
+    .cv-projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .cv-project-card {
+      background: var(--paper-card);
+      border: 1px solid var(--line);
+      padding: 18px 20px;
+    }
+    .cv-project-card .mono { display: block; color: var(--orange); font-weight: 700; font-size: 10px; margin-bottom: 5px; }
+    .cv-project-card h3 { margin: 0 0 8px; font-size: 15px; font-weight: 800; color: var(--ink); line-height: 1.3; }
+    .cv-project-card p { margin: 0; font-size: 13px; line-height: 1.6; color: var(--muted); }
+
+    /* Two-column Credentials & Workshops */
+    .split-lists { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .cv-panel-box { background: var(--paper-card); border: 1px solid var(--line); padding: 20px 22px; }
+    .cv-panel-box h3 { margin: 0 0 12px; font-size: 15px; font-weight: 800; color: var(--ink); }
+    .clean-bullets { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 8px; font-size: 13px; line-height: 1.6; color: var(--muted); }
+    .clean-bullets strong { color: var(--ink); }
+
+    /* Skills Pills Grid */
+    .skills-split { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 24px; }
+    .skill-pills { display: flex; flex-wrap: wrap; gap: 7px; list-style: none; padding: 0; margin: 0; }
+    .skill-pill { padding: 6px 10px; background: var(--paper); border: 1px solid var(--line); font-family: var(--mono); font-size: 10px; font-weight: 600; color: var(--ink); }
+    .skill-pill strong { color: var(--green); }
+
+    /* Personal Info & Declaration */
+    .personal-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .personal-cell { background: var(--paper-card); border: 1px solid var(--line); padding: 14px 16px; }
+    .personal-cell .mono { display: block; color: var(--muted); font-size: 10px; margin-bottom: 4px; }
+    .personal-cell strong { font-size: 13px; font-weight: 700; color: var(--ink); }
+    .declaration-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      background: var(--paper-card);
+      border: 1px solid var(--line);
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    footer { border-top: 1px solid var(--line); }
+    .footer-inner { min-height: 76px; display: flex; justify-content: space-between; align-items: center; gap: 20px; color: var(--muted); }
+    .footer-inner strong { color: var(--ink); }
+    .footer-links { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .footer-links a { text-decoration: none; color: var(--muted); font-size: 11px; font-weight: 700; transition: color .2s ease; }
+    .footer-links a:hover { color: var(--orange); }
+    :focus-visible { outline: 3px solid var(--orange); outline-offset: 4px; }
+
+    @media (max-width: 820px) {
+      .cv-projects-grid, .split-lists, .skills-split { grid-template-columns: 1fr; }
+      .personal-strip { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 760px) {
+      .shell { width: min(100% - 32px, 560px); }
+      .nav { min-height: 64px; }
+      .menu-toggle { display: grid; place-items: center; }
+      .nav-links { position: absolute; top: 63px; right: 0; left: 0; display: none; align-items: stretch; gap: 0; padding: 8px 20px 18px; background: var(--paper); border-bottom: 1px solid var(--line); }
+      .nav-links.is-open { display: flex; flex-direction: column; }
+      .nav-links a { padding: 13px 0; }
+      .nav-links .nav-cta { align-self: start; margin-top: 6px; padding: 11px 14px; }
+      .cv-sheet { padding: 26px 20px; }
+      .cv-header { grid-template-columns: 1fr; gap: 18px; }
+      .personal-strip { grid-template-columns: 1fr; }
+      .footer-inner { min-height: 82px; align-items: flex-start; justify-content: center; flex-direction: column; gap: 7px; padding-block: 18px; }
+    }
+
+    @media print {
+      body { background: #ffffff; }
+      .site-header, .vision-banner, footer { display: none !important; }
+      .shell { width: 100%; margin: 0; }
+      .cv-sheet { border: 0; box-shadow: none; padding: 0; margin: 0; }
+      .cv-section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="index.html#home" aria-label="Nasim Sha, home"><span class="brand-mark">NS</span><span>Nasim Sha</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html#hub">Portfolio Hub</a>
+        <a href="dream-cv.html" aria-current="page">Dream CV</a>
+        <a href="article.html">Why Civil + AI</a>
+        <a class="nav-cta" href="index.html#contact">Say hello <span aria-hidden="true">&nearr;</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="shell">
+    <div class="vision-banner">
+      <div class="vision-banner-copy">
+        <div class="vision-kicker mono"><span class="status-dot" aria-hidden="true"></span> Aspirational Career Blueprint &middot; Target 2035</div>
+        <h1>2035 Dream CV Dossier</h1>
+        <p>A structured 10-year career vision pairing my verified schooling and active B.Tech studies at LPU (2026&ndash;2030) with projected infrastructure internships, AEC engineering goals, and target Senior AI roles at Autodesk by 2035.</p>
+      </div>
+      <div class="vision-actions">
+        <button type="button" class="button button-lime" onclick="window.print()">Print / Save PDF</button>
+        <a class="button button-secondary" style="border-color: rgba(243,241,233,.4); color: var(--paper);" href="index.html#roadmap">&larr; Back to Roadmap</a>
+      </div>
+    </div>
+
+    <article class="cv-sheet" aria-label="Dream CV Document">
+      <!-- Header -->
+      <header class="cv-header">
+        <div class="cv-portrait">
+          <img src="profile.jpg" alt="Portrait of Nasim Sha">
+        </div>
+        <div>
+          <div class="cv-name-row">
+            <h2>NASIM SHA</h2>
+            <span class="cv-target-pill mono">Dream CV &middot; Target Profile 2035</span>
+          </div>
+          <p class="cv-role-title">Senior Software Engineer (AI for AEC) | Target Organization: Autodesk</p>
+          <div class="cv-contact-grid">
+            <span><strong>Location:</strong> Alappuzha, Kerala, India</span>
+            <span><strong>Mobile:</strong> <a href="tel:+916238524094">+91-6238524094</a></span>
+            <span><strong>E-mail:</strong> <a href="mailto:sinannasim038@gmail.com">sinannasim038@gmail.com</a></span>
+            <span><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/nasim-sha-02a1733ba" target="_blank" rel="noopener noreferrer">linkedin.com/in/nasim-sha-02a1733ba &nearr;</a></span>
+          </div>
+        </div>
+      </header>
+
+      <!-- 1. Chief Objectives -->
+      <section class="cv-section">
+        <h2 class="cv-section-title"><span>01 &middot; Chief Objectives</span><span class="cv-section-tag">2035 Target Statement</span></h2>
+        <p class="cv-objective">
+          Senior Software Engineer with 5 years of projected experience at Autodesk building AI and data-driven solutions for the architecture, engineering and construction (AEC) industry. B.Tech (Integrated) in Civil Engineering with AI and ML, with hands-on strength in BIM, Civil 3D, Python, computer vision, predictive analytics and digital twins. Aiming toward a Lead / Principal-level role in construction technology driving AI products for infrastructure projects and mentoring engineering teams.
+        </p>
+      </section>
+
+      <!-- 2. Education -->
+      <section class="cv-section">
+        <h2 class="cv-section-title"><span>02 &middot; Education</span><span class="cv-section-tag">Completed &amp; Projected</span></h2>
+        <div class="edu-table-wrap">
+          <table class="edu-table">
+            <thead>
+              <tr>
+                <th>Education</th>
+                <th>Institute / School</th>
+                <th>Board / University</th>
+                <th>Year</th>
+                <th>Score / Target</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>B.Tech Integrated (Civil, AI &amp; ML)</strong> <span class="status-chip chip-target">1st Semester &middot; In Progress</span></td>
+                <td>Lovely Professional University</td>
+                <td>Lovely Professional University</td>
+                <td>2026&ndash;2030</td>
+                <td>Target 9.0+ CGPA</td>
+              </tr>
+              <tr>
+                <td><strong>12th Standard CBSE</strong> <span class="status-chip chip-real">Verified</span></td>
+                <td>Cherupushpa Bethany Senior Secondary School, Kerala</td>
+                <td>CBSE</td>
+                <td>2026</td>
+                <td>63%</td>
+              </tr>
+              <tr>
+                <td><strong>10th Standard CBSE</strong> <span class="status-chip chip-real">Verified</span></td>
+                <td>Cherupushpa Bethany Senior Secondary School, Kerala</td>
+                <td>CBSE</td>
+                <td>2023</td>
+                <td>81%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 3. Target Experience Trajectory -->
+      <section class="cv-section">
+        <h2 class="cv-section-title"><span>03 &middot; Projected Professional Experience</span><span class="cv-section-tag">Target Trajectory 2028&ndash;2035</span></h2>
+        <div class="exp-list">
+          <article class="exp-item is-senior">
+            <div class="exp-head">
+              <h3>Senior Software Engineer &mdash; AI &amp; Digital Twins for Infrastructure | Autodesk</h3>
+              <span class="exp-date mono">Jul 2032 &ndash; Target 2035</span>
+            </div>
+            <p class="exp-sub">Infrastructure &amp; Construction Solutions Division</p>
+            <ul class="exp-bullets">
+              <li><strong>Digital Twin Platform:</strong> Lead development of a BIM + IoT sensor + machine learning digital twin for monitoring bridge and highway asset health.</li>
+              <li><strong>Product Delivery:</strong> Lead a 4-member team delivering AI features for quantity takeoff and Civil 3D / Forma workflows used on &#8377;500+ crore infrastructure projects.</li>
+              <li><strong>Customer Impact &amp; Mentoring:</strong> Reduce rework, cost overrun, and schedule delay by 15&ndash;20% while mentoring 5+ interns and new joiners on BIM, Python, and ML.</li>
+            </ul>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-head">
+              <h3>Associate Software Engineer &mdash; AI/ML for AEC | Autodesk (Target Campus Placement)</h3>
+              <span class="exp-date mono">Jul 2030 &ndash; Jun 2032</span>
+            </div>
+            <p class="exp-sub">Construction Solutions Team</p>
+            <ul class="exp-bullets">
+              <li><strong>Computer-Vision Progress Monitoring:</strong> Deploy drone and site-camera models across 5+ highway and building sites, cutting manual inspection effort by 40%.</li>
+              <li><strong>Predictive Analytics &amp; Data Pipelines:</strong> Build 85%+ accuracy delay prediction models and Python/SQL pipelines on AWS merging survey, QTO, and quality-test data.</li>
+            </ul>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-head">
+              <h3>AI &amp; Data Analytics Trainee &mdash; Construction Technology | AECOM</h3>
+              <span class="exp-date mono">Jan 2030 &ndash; Jun 2030</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Build Python ML models monitoring construction progress from drone and site images, predicting cost overruns and schedule delays into quality/progress dashboards.</li>
+            </ul>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-head">
+              <h3>Project Planning &amp; Estimation Intern (OJT) | Afcons Infrastructure</h3>
+              <span class="exp-date mono">Dec 2029</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Primavera P6 and MS Project scheduling, Bill of Quantities (BOQ) takeoff estimation, and beam/column analysis in STAAD.Pro per IS codes.</li>
+            </ul>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-head">
+              <h3>BIM Modeler Intern | Bimlord</h3>
+              <span class="exp-date mono">Jun 2029 &ndash; Jul 2029</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Develop Revit Architecture, Structure, and MEP models for multi-storey buildings, resolve multidisciplinary clashes, and generate BIM schedules and quantity reports.</li>
+            </ul>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-head">
+              <h3>Site &amp; Automation Intern | L&amp;T Construction &ndash; NHAI Project</h3>
+              <span class="exp-date mono">Dec 2028</span>
+            </div>
+            <p class="exp-sub">Highway Infrastructure Division</p>
+            <ul class="exp-bullets">
+              <li>Supervise subgrade compaction and pavement laying per MORTH/IRC specs, map Total Station/GPS surveys into Civil 3D, run Python drone earthwork scripts, and coordinate on-site quality tests.</li>
+            </ul>
+          </article>
+
+          <article class="exp-item">
+            <div class="exp-head">
+              <h3>CAD &amp; BIM Design Intern | Autodesk Authorized Training Center</h3>
+              <span class="exp-date mono">Jun 2028 &ndash; Jul 2028</span>
+            </div>
+            <ul class="exp-bullets">
+              <li>Develop geometric highway alignments, corridors, DEMs, cut-and-fill QTO analysis, and standardized 2D reinforcement drawings using Autodesk Civil 3D and AutoCAD.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. Academic Projects Pipeline -->
+      <section class="cv-section">
+        <h2 class="cv-section-title"><span>04 &middot; Academic Projects Plan</span><span class="cv-section-tag">LPU &amp; Industry Capstone (2027&ndash;2030)</span></h2>
+        <div class="cv-projects-grid">
+          <article class="cv-project-card">
+            <span class="mono">01 &middot; May &ndash; Jun 2027</span>
+            <h3>Extensive Survey Camp Report (LPU)</h3>
+            <p>Total Station and GPS survey across tank, water supply, highway, and town layouts with AutoCAD mapping deliverables.</p>
+          </article>
+          <article class="cv-project-card">
+            <span class="mono">02 &middot; Aug &ndash; Dec 2027</span>
+            <h3>AutoCAD RC Reinforcement Detailing + Python</h3>
+            <p>Bending moment/shear diagram study paired with structural drawings in AutoCAD and a Python tool for rebar quantity estimation.</p>
+          </article>
+          <article class="cv-project-card">
+            <span class="mono">03 &middot; Jan &ndash; Mar 2028</span>
+            <h3>International Roughness Index (IRI) Survey</h3>
+            <p>Individual research conducting IRI analysis on package 415, SH-78 using a car-mounted Bump Integrator.</p>
+          </article>
+          <article class="cv-project-card">
+            <span class="mono">04 &middot; Aug &ndash; Dec 2028</span>
+            <h3>AI-Based Pavement Distress Detection</h3>
+            <p>YOLO deep learning model trained on 2,000+ road images detecting cracks and potholes (&gt;85% mAP) correlated with IRI scores.</p>
+          </article>
+          <article class="cv-project-card">
+            <span class="mono">05 &middot; Feb &ndash; May 2029</span>
+            <h3>Soil Moisture Prediction via Arduino &amp; Python</h3>
+            <p>Team Lead building hardware saturation testing and Python regression models predicting soil moisture content in poorly graded soils.</p>
+          </article>
+          <article class="cv-project-card">
+            <span class="mono">06 &middot; Jan &ndash; May 2030</span>
+            <h3>Capstone: Highway Corridor Digital Twin (AECOM)</h3>
+            <p>Team Lead combining BIM, drone imagery, and machine learning to track corridor progress and predict schedule delays.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- 5. Achievements & Workshops -->
+      <section class="cv-section">
+        <h2 class="cv-section-title"><span>05 &middot; Target Honors, Certifications &amp; Workshops</span><span class="cv-section-tag">Planned Credentials 2027&ndash;2034</span></h2>
+        <div class="split-lists">
+          <div class="cv-panel-box">
+            <h3>Target Awards &amp; Certifications</h3>
+            <ul class="clean-bullets">
+              <li><strong>Autodesk Outstanding Performer Award</strong> (2033) for infrastructure digital twin platform &amp; 2 international research papers on AI asset management.</li>
+              <li><strong>PMI Project Management Professional (PMP)</strong> (2033), <strong>AWS ML Engineer &ndash; Associate</strong> &amp; <strong>buildingSMART OpenBIM</strong> (2031).</li>
+              <li><strong>LPU Academic Excellence Award</strong> &amp; First Class Distinction graduation target (9.0+ CGPA, 2030).</li>
+              <li><strong>Autodesk Certified</strong> (AutoCAD, Revit Arch/Structure/MEP), <strong>Primavera P6 / MSP / Forma</strong>, <strong>1st Prize Technical Paper (2029)</strong> &amp; <strong>Smart Infrastructure Hackathon Winner (2028)</strong>.</li>
+            </ul>
+          </div>
+          <div class="cv-panel-box">
+            <h3>Planned Workshops &amp; Technical Seminars</h3>
+            <ul class="clean-bullets">
+              <li><strong>Autodesk Research (2033):</strong> Digital Twins &amp; Smart Infrastructure Workshop.</li>
+              <li><strong>LPU School of Civil Engg. (2028&ndash;2029):</strong> Digital Construction &amp; Placement Prep, IRC/MORTH Pavement Webinar, Total Station/GPS/Drone Surveying, Sustainable Net-Zero Buildings.</li>
+              <li><strong>LPU Core Computing &amp; BIM (2027&ndash;2028):</strong> Python Data &amp; Automation in Construction, AI/ML in Civil Engg., BIM Fundamentals (Revit/Navisworks), AutoCAD &amp; Civil 3D Design.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Technical & Personal Skills -->
+      <section class="cv-section">
+        <h2 class="cv-section-title"><span>06 &middot; Target Competency Stack</span><span class="cv-section-tag">Engineering &amp; Software</span></h2>
+        <div class="skills-split">
+          <div class="cv-panel-box">
+            <h3>Technical &amp; Software Stack Goals</h3>
+            <ul class="skill-pills">
+              <li class="skill-pill"><strong>CAD/BIM:</strong> AutoCAD &amp; Civil 3D</li>
+              <li class="skill-pill">Revit Arch / Structure / MEP</li>
+              <li class="skill-pill">Navisworks</li>
+              <li class="skill-pill">STAAD.Pro</li>
+              <li class="skill-pill"><strong>PM:</strong> Primavera P6 &amp; MSP</li>
+              <li class="skill-pill">QTO / BOQ / Forma</li>
+              <li class="skill-pill"><strong>AI/ML:</strong> Python (NumPy, Pandas, scikit-learn)</li>
+              <li class="skill-pill">PyTorch &amp; YOLO Computer Vision</li>
+              <li class="skill-pill">Drone Photogrammetry &amp; QGIS</li>
+              <li class="skill-pill">Digital Twins &amp; IoT Sensors</li>
+              <li class="skill-pill">SQL, Power BI &amp; AWS / Azure</li>
+              <li class="skill-pill">Total Station, MATLAB, Excel</li>
+            </ul>
+          </div>
+          <div class="cv-panel-box">
+            <h3>Personal &amp; Leadership Skills</h3>
+            <ul class="skill-pills">
+              <li class="skill-pill">Team Leadership</li>
+              <li class="skill-pill">Analytical Problem Solving</li>
+              <li class="skill-pill">Technical Writing</li>
+              <li class="skill-pill">Presentation Skills</li>
+              <li class="skill-pill">Time Management</li>
+              <li class="skill-pill">Adaptability</li>
+              <li class="skill-pill">Attention to Detail</li>
+              <li class="skill-pill">Mentoring</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Personal Profile & Declaration -->
+      <section class="cv-section">
+        <h2 class="cv-section-title"><span>07 &middot; Personal Information &amp; Blueprint Note</span><span class="cv-section-tag">Verified Details</span></h2>
+        <div class="personal-strip">
+          <div class="personal-cell"><span class="mono">Date of Birth</span><strong>20 / 01 / 2008</strong></div>
+          <div class="personal-cell"><span class="mono">Nationality</span><strong>Indian</strong></div>
+          <div class="personal-cell"><span class="mono">Languages (R/W/S)</span><strong>English &middot; Hindi &middot; Malayalam</strong></div>
+          <div class="personal-cell"><span class="mono">Interests</span><strong>Football &middot; Video Editing &middot; Travel &middot; Gaming</strong></div>
+        </div>
+        <div class="declaration-bar">
+          <span><strong>Blueprint Note:</strong> Verified personal and CBSE schooling history paired with 2026&ndash;2035 target career vision &mdash; Alappuzha, Kerala, India.</span>
+          <span class="mono" style="color: var(--green); font-weight: 700;">Nasim Sha &middot; LPU</span>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer>
+    <div class="footer-inner shell mono">
+      <span><strong>Nasim Sha</strong> &middot; Civil Eng &times; AI &middot; LPU &middot; <a href="index.html" style="text-decoration: underline; color: inherit;">Portfolio Home</a></span>
+      <div class="footer-links">
+        <a href="mailto:sinannasim038@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/nasim-sha-02a1733ba?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_ios" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/sinannasim038-commits?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://wa.me/qr/UC3IT2XPAEZEP1?s=r" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://www.instagram.com/n_zeem/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+      <span>Alappuzha, Kerala &middot; <span id="year"></span></span>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
+      navLinks.classList.toggle('is-open', !isOpen);
+    });
+    navLinks.addEventListener('click', (event) => {
+      if (event.target.closest('a')) {
+        navLinks.classList.remove('is-open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Open navigation');
+      }
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
